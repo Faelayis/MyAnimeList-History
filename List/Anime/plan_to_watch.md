@@ -1,7 +1,8 @@
-# Plan to Watch (348)
+# Plan to Watch (349)
 
 |                      id                      |    Type    | Season |    Source    |                                                        Title                                                        |    Updated    | Plan Start Date |
 | :------------------------------------------: | :--------: | :----: | :----------: | :-----------------------------------------------------------------------------------------------------------------: | :-----------: | :-------------: |
+| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |     manga    |                                                     Tougen Anki                                                     |  6 hours ago  |        -        |
 | [60223](https://myanimelist.net/anime/60223) |     tv     |  2026  |   web_manga  |                                                Kaya-chan wa Kowakunai                                               |  5 months ago |        -        |
 | [62613](https://myanimelist.net/anime/62613) |     tv     |  2027  |     manga    |                                                    Youchien Wars                                                    |  6 months ago |        -        |
 | [63130](https://myanimelist.net/anime/63130) | tv_special |  2026  |     manga    |                                             Boku no Hero Academia: More                                             |  7 months ago |        -        |
@@ -13,7 +14,7 @@
 | [62568](https://myanimelist.net/anime/62568) |     tv     |  2026  |     manga    |                                           Dr. Stone: Science Future Part 3                                          |  8 months ago |        -        |
 | [61316](https://myanimelist.net/anime/61316) |     tv     |  2026  |  light_novel |                                   Re:Zero kara Hajimeru Isekai Seikatsu 4th Season                                  |  8 months ago |        -        |
 | [27655](https://myanimelist.net/anime/27655) |     tv     |  2015  |   original   |                                                 Aldnoah.Zero Part 2                                                 |  9 months ago |        -        |
-| [24037](https://myanimelist.net/anime/24037) |     tv     |  2014  |   card_game  |                                                Selector Spread WIXOSS                                               |  9 months ago |        -        |
+| [24037](https://myanimelist.net/anime/24037) |     tv     |  2014  |   card_game  |                                                Selector Spread WIXOSS                                               | 10 months ago |        -        |
 | [40550](https://myanimelist.net/anime/40550) |     tv     |  2020  |  mixed_media |                                                Assault Lily: Bouquet                                                | 10 months ago |        -        |
 | [50392](https://myanimelist.net/anime/50392) |     tv     |  2024  |     manga    |                                                 Mato Seihei no Slave                                                | 11 months ago |        -        |
 | [60058](https://myanimelist.net/anime/60058) |     tv     |  2026  |     manga    |                                               [Oshi no Ko] 3rd Season                                               | 11 months ago |        -        |
@@ -157,7 +158,7 @@
 | [40046](https://myanimelist.net/anime/40046) |     tv     |  2020  |   original   |                                                      Id:Invaded                                                     |  3 years ago  |        -        |
 | [40961](https://myanimelist.net/anime/40961) |     tv     |  2021  |     game     |                                                    Hortensia Saga                                                   |  3 years ago  |        -        |
 | [54865](https://myanimelist.net/anime/54865) |     tv     |  2024  |     manga    |                                               Blue Lock vs. U-20 Japan                                              |  3 years ago  |        -        |
-| [31245](https://myanimelist.net/anime/31245) |    movie   |  2016  |     music    |                                 Zutto Mae kara Suki deshita. Kokuhaku Jikkou Iinkai                                 |  3 years ago  |        -        |
+| [31245](https://myanimelist.net/anime/31245) |    movie   |  2016  |     music    |                                 Zutto Mae kara Suki deshita. Kokuhaku Jikkou Iinkai                                 |  4 years ago  |        -        |
 | [11235](https://myanimelist.net/anime/11235) |     tv     |  2012  | visual_novel |                                                   Amagami SS+ Plus                                                  |  4 years ago  |        -        |
 |  [9776](https://myanimelist.net/anime/9776)  |     tv     |  2011  | 4_koma_manga |                                                      A-Channel                                                      |  4 years ago  |        -        |
 | [16009](https://myanimelist.net/anime/16009) |     tv     |  2013  |  light_novel |                                             Kamisama no Inai Nichiyoubi                                             |  4 years ago  |        -        |
@@ -227,8 +228,8 @@
 | [50738](https://myanimelist.net/anime/50738) |     tv     |  2025  |  light_novel |                     Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita: Sono Ni                     |  4 years ago  |        -        |
 | [51632](https://myanimelist.net/anime/51632) |     tv     |  2023  |  light_novel |                                          Isekai wa Smartphone to Tomo ni. 2                                         |  4 years ago  |        -        |
 |  [7592](https://myanimelist.net/anime/7592)  |     tv     |  2010  |     manga    |                                                  Nurarihyon no Mago                                                 |  4 years ago  |        -        |
-| [27831](https://myanimelist.net/anime/27831) |     tv     |  2015  |  light_novel |                                                   Durarara!!x2 Ten                                                  |  4 years ago  |        -        |
-| [23199](https://myanimelist.net/anime/23199) |     tv     |  2015  |  light_novel |                                                  Durarara!!x2 Shou                                                  |  4 years ago  |        -        |
+| [27831](https://myanimelist.net/anime/27831) |     tv     |  2015  |  light_novel |                                                   Durarara!!x2 Ten                                                  |  5 years ago  |        -        |
+| [23199](https://myanimelist.net/anime/23199) |     tv     |  2015  |  light_novel |                                                  Durarara!!x2 Shou                                                  |  5 years ago  |        -        |
 | [10378](https://myanimelist.net/anime/10378) |     tv     |  2011  |     manga    |                                                Shinryaku!? Ika Musume                                               |  5 years ago  |        -        |
 |  [8557](https://myanimelist.net/anime/8557)  |     tv     |  2010  |     manga    |                                                Shinryaku! Ika Musume                                                |  5 years ago  |        -        |
 | [49785](https://myanimelist.net/anime/49785) |     tv     |  2024  |   web_manga  |                                              Fairy Tail: 100-nen Quest                                              |  5 years ago  |        -        |
