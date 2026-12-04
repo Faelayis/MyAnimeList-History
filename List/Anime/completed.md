@@ -1,7 +1,8 @@
-# Completed (484)
+# Completed (485)
 
 |                      id                      |    Type    | Season | Score |                                                   Title                                                   |   Completed   | Start Date | Finish Date |
 | :------------------------------------------: | :--------: | :----: | :---: | :-------------------------------------------------------------------------------------------------------: | :-----------: | :--------: | :---------: |
+| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |   7   |                                                Tougen Anki                                                |   Yesterday   | 12/01/2026 |  12/03/2026 |
 | [11061](https://myanimelist.net/anime/11061) |     tv     |  2011  |   7   |                                           Hunter x Hunter (2011)                                          |  2 months ago | 08/24/2021 |  09/13/2026 |
 | [57658](https://myanimelist.net/anime/57658) |     tv     |  2026  |   8   |                                  Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen                                 |  5 months ago | 01/10/2026 |  06/24/2026 |
 | [59978](https://myanimelist.net/anime/59978) |     tv     |  2026  |   9   |                                        Sousou no Frieren 2nd Season                                       |  8 months ago | 01/17/2026 |  04/05/2026 |
@@ -42,7 +43,7 @@
 | [48583](https://myanimelist.net/anime/48583) |     tv     |  2022  |   5   |                                Shingeki no Kyojin: The Final Season Part 2                                |  3 years ago  | 01/28/2022 |  11/08/2023 |
 | [37475](https://myanimelist.net/anime/37475) |     tv     |  2018  |   9   |                                          Kishuku Gakkou no Juliet                                         |  3 years ago  | 10/29/2023 |  10/29/2023 |
 | [56210](https://myanimelist.net/anime/56210) |    music   |  2023  |   6   |                                              Neoki Yashinoki                                              |  3 years ago  | 08/30/2023 |  08/30/2023 |
-| [48585](https://myanimelist.net/anime/48585) |    movie   |  2023  |   6   |                                       Black Clover: Mahou Tei no Ken                                      |  3 years ago  | 07/19/2023 |  07/19/2023 |
+| [48585](https://myanimelist.net/anime/48585) |    movie   |  2023  |   6   |                                    Black Clover Movie: Mahou Tei no Ken                                   |  3 years ago  | 07/19/2023 |  07/19/2023 |
 | [49618](https://myanimelist.net/anime/49618) |     ona    |  2023  |   6   |                                          Shuumatsu no Walküre II                                          |  3 years ago  | 01/27/2023 |  07/14/2023 |
 | [46569](https://myanimelist.net/anime/46569) |     tv     |  2023  |   7   |                                                 Jigokuraku                                                |  3 years ago  | 04/02/2023 |  07/02/2023 |
 | [52211](https://myanimelist.net/anime/52211) |     tv     |  2023  |   6   |                                                   Mashle                                                  |  3 years ago  | 04/08/2023 |  07/01/2023 |
@@ -305,7 +306,7 @@
 | [32648](https://myanimelist.net/anime/32648) |     tv     |  2016  |   7   |                                                 Handa-kun                                                 |  5 years ago  | 05/30/2021 |  05/30/2021 |
 | [33487](https://myanimelist.net/anime/33487) |     tv     |  2017  |   7   |                                          Masamune-kun no Revenge                                          |  5 years ago  | 05/29/2021 |  05/29/2021 |
 | [37377](https://myanimelist.net/anime/37377) |     ova    |  2018  |   5   |    Masamune-kun no Revenge: Uchi no Mama ni Kagitte/Tsunade Shima, Futatabi./12-Ji wo Sugita Cinderella   |  5 years ago  | 05/29/2021 |  05/29/2021 |
-| [39017](https://myanimelist.net/anime/39017) |     tv     |  2020  |   7   |                                                Kyokou Suiri                                               |  5 years ago  | 11/28/2020 |  05/28/2021 |
+| [39017](https://myanimelist.net/anime/39017) |     tv     |  2020  |   7   |                                                Kyokou Suiri                                               |  6 years ago  | 11/28/2020 |  05/28/2021 |
 | [23385](https://myanimelist.net/anime/23385) |   special  |  2014  |   8   |                                        Kyoukai no Kanata: Shinonome                                       |  6 years ago  | 05/27/2021 |  05/27/2021 |
 |  [6547](https://myanimelist.net/anime/6547)  |     tv     |  2010  |   7   |                                                Angel Beats!                                               |  5 years ago  | 05/24/2021 |  05/24/2021 |
 | [43609](https://myanimelist.net/anime/43609) |     ova    |  2021  |   8   |                       Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen OVA                      |  5 years ago  | 05/24/2021 |  05/24/2021 |
