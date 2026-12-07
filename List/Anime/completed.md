@@ -2,7 +2,7 @@
 
 |                      id                      |    Type    | Season | Score |                                                   Title                                                   |   Completed   | Start Date | Finish Date |
 | :------------------------------------------: | :--------: | :----: | :---: | :-------------------------------------------------------------------------------------------------------: | :-----------: | :--------: | :---------: |
-| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |   7   |                                                Tougen Anki                                                |   3 days ago  | 12/01/2026 |  12/03/2026 |
+| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |   7   |                                                Tougen Anki                                                |   4 days ago  | 12/01/2026 |  12/03/2026 |
 | [11061](https://myanimelist.net/anime/11061) |     tv     |  2011  |   7   |                                           Hunter x Hunter (2011)                                          |  3 months ago | 08/24/2021 |  09/13/2026 |
 | [57658](https://myanimelist.net/anime/57658) |     tv     |  2026  |   8   |                                  Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen                                 |  5 months ago | 01/10/2026 |  06/24/2026 |
 | [59978](https://myanimelist.net/anime/59978) |     tv     |  2026  |   9   |                                        Sousou no Frieren 2nd Season                                       |  8 months ago | 01/17/2026 |  04/05/2026 |
@@ -63,8 +63,8 @@
 | [48561](https://myanimelist.net/anime/48561) |    movie   |  2021  |   7   |                                           Jujutsu Kaisen 0 Movie                                          |  3 years ago  | 04/06/2023 |  04/06/2023 |
 | [32282](https://myanimelist.net/anime/32282) |     tv     |  2016  |   6   |                                       Shokugeki no Souma: Ni no Sara                                      |  3 years ago  | 04/06/2023 |  04/06/2023 |
 | [28171](https://myanimelist.net/anime/28171) |     tv     |  2015  |   7   |                                             Shokugeki no Souma                                            |  3 years ago  | 04/05/2023 |  04/06/2023 |
-| [34822](https://myanimelist.net/anime/34822) |     tv     |  2017  |   8   |                                               Tsuki ga Kirei                                              |  3 years ago  | 04/02/2023 |  04/03/2023 |
-| [40530](https://myanimelist.net/anime/40530) |     tv     |  2021  |   9   |                                          Jaku-Chara Tomozaki-kun                                          |  3 years ago  | 01/09/2021 |  04/03/2023 |
+| [34822](https://myanimelist.net/anime/34822) |     tv     |  2017  |   8   |                                               Tsuki ga Kirei                                              |  4 years ago  | 04/02/2023 |  04/03/2023 |
+| [40530](https://myanimelist.net/anime/40530) |     tv     |  2021  |   9   |                                          Jaku-Chara Tomozaki-kun                                          |  4 years ago  | 01/09/2021 |  04/03/2023 |
 | [50932](https://myanimelist.net/anime/50932) |     tv     |  2023  |   8   |                                    Saikyou Onmyouji no Isekai Tenseiki                                    |  4 years ago  | 03/30/2023 |  04/02/2023 |
 | [50608](https://myanimelist.net/anime/50608) |     tv     |  2023  |   8   |                                     Tokyo Revengers: Seiya Kessen-hen                                     |  4 years ago  | 01/08/2023 |  04/02/2023 |
 | [52305](https://myanimelist.net/anime/52305) |     tv     |  2023  |   6   |                                           Tomo-chan wa Onnanoko!                                          |  4 years ago  | 01/16/2023 |  03/30/2023 |
