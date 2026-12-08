@@ -2,7 +2,7 @@
 
 |                      id                      |    Type    | Season | Score |                                                   Title                                                   |   Completed   | Start Date | Finish Date |
 | :------------------------------------------: | :--------: | :----: | :---: | :-------------------------------------------------------------------------------------------------------: | :-----------: | :--------: | :---------: |
-| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |   7   |                                                Tougen Anki                                                |   4 days ago  | 12/01/2026 |  12/03/2026 |
+| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |   7   |                                                Tougen Anki                                                |   5 days ago  | 12/01/2026 |  12/03/2026 |
 | [11061](https://myanimelist.net/anime/11061) |     tv     |  2011  |   7   |                                           Hunter x Hunter (2011)                                          |  3 months ago | 08/24/2021 |  09/13/2026 |
 | [57658](https://myanimelist.net/anime/57658) |     tv     |  2026  |   8   |                                  Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen                                 |  5 months ago | 01/10/2026 |  06/24/2026 |
 | [59978](https://myanimelist.net/anime/59978) |     tv     |  2026  |   9   |                                        Sousou no Frieren 2nd Season                                       |  8 months ago | 01/17/2026 |  04/05/2026 |
@@ -157,7 +157,7 @@
 | [35839](https://myanimelist.net/anime/35839) |     tv     |  2018  |   7   |                                          Sora yori mo Tooi Basho                                          |  4 years ago  | 05/07/2022 |  05/07/2022 |
 | [40586](https://myanimelist.net/anime/40586) |     tv     |  2021  |   7   |                     Slime Taoshite 300-nen, Shiranai Uchi ni Level Max ni Nattemashita                    |  4 years ago  | 05/03/2022 |  05/07/2022 |
 | [36632](https://myanimelist.net/anime/36632) |     tv     |  2018  |   6   |                              Ore ga Suki nano wa Imouto dakedo Imouto ja Nai                              |  4 years ago  | 05/25/2021 |  05/07/2022 |
-| [50549](https://myanimelist.net/anime/50549) |     ona    |  2022  |   6   |                                                   Bubble                                                  |  4 years ago  | 05/03/2022 |  05/03/2022 |
+| [50549](https://myanimelist.net/anime/50549) |     ona    |  2022  |   6   |                                                   Bubble                                                  |  5 years ago  | 05/03/2022 |  05/03/2022 |
 | [31637](https://myanimelist.net/anime/31637) |     tv     |  2016  |   7   |                             Gate: Jieitai Kanochi nite, Kaku Tatakaeri Part 2                             |  5 years ago  | 04/20/2022 |  04/22/2022 |
 | [28907](https://myanimelist.net/anime/28907) |     tv     |  2015  |   8   |                                 Gate: Jieitai Kanochi nite, Kaku Tatakaeri                                |  5 years ago  | 04/20/2022 |  04/20/2022 |
 | [30296](https://myanimelist.net/anime/30296) |     tv     |  2015  |   8   |                                          Rakudai Kishi no Cavalry                                         |  5 years ago  | 04/18/2022 |  04/18/2022 |
@@ -302,7 +302,7 @@
 | [25397](https://myanimelist.net/anime/25397) |     tv     |  2015  |   6   |                                                Absolute Duo                                               |  5 years ago  |      -     |  06/05/2021 |
 | [12175](https://myanimelist.net/anime/12175) |     tv     |  2012  |   6   |                                         Koi to Senkyo to Chocolate                                        |  5 years ago  | 06/03/2021 |  06/03/2021 |
 | [18045](https://myanimelist.net/anime/18045) |   special  |  2013  |   6   |                                  Koi to Senkyo to Chocolate: Koi Imouto!                                  |  5 years ago  | 06/03/2021 |  06/03/2021 |
-| [34881](https://myanimelist.net/anime/34881) |     tv     |  2017  |   8   |                                                  Aho Girl                                                 |  5 years ago  | 06/01/2021 |  06/01/2021 |
+| [34881](https://myanimelist.net/anime/34881) |     tv     |  2017  |   8   |                                                  Aho Girl                                                 |  6 years ago  | 06/01/2021 |  06/01/2021 |
 | [32648](https://myanimelist.net/anime/32648) |     tv     |  2016  |   7   |                                                 Handa-kun                                                 |  6 years ago  | 05/30/2021 |  05/30/2021 |
 | [33487](https://myanimelist.net/anime/33487) |     tv     |  2017  |   7   |                                          Masamune-kun no Revenge                                          |  6 years ago  | 05/29/2021 |  05/29/2021 |
 | [37377](https://myanimelist.net/anime/37377) |     ova    |  2018  |   5   |    Masamune-kun no Revenge: Uchi no Mama ni Kagitte/Tsunade Shima, Futatabi./12-Ji wo Sugita Cinderella   |  6 years ago  | 05/29/2021 |  05/29/2021 |
