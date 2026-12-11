@@ -2,7 +2,7 @@
 
 |                      id                      |    Type    | Season | Score |                                                   Title                                                   |   Completed   | Start Date | Finish Date |
 | :------------------------------------------: | :--------: | :----: | :---: | :-------------------------------------------------------------------------------------------------------: | :-----------: | :--------: | :---------: |
-| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |   7   |                                                Tougen Anki                                                |   6 days ago  | 12/01/2026 |  12/03/2026 |
+| [58811](https://myanimelist.net/anime/58811) |     tv     |  2025  |   7   |                                                Tougen Anki                                                |   Last week   | 12/01/2026 |  12/03/2026 |
 | [11061](https://myanimelist.net/anime/11061) |     tv     |  2011  |   7   |                                           Hunter x Hunter (2011)                                          |  3 months ago | 08/24/2021 |  09/13/2026 |
 | [57658](https://myanimelist.net/anime/57658) |     tv     |  2026  |   8   |                                  Jujutsu Kaisen: Shimetsu Kaiyuu - Zenpen                                 |  6 months ago | 01/10/2026 |  06/24/2026 |
 | [59978](https://myanimelist.net/anime/59978) |     tv     |  2026  |   9   |                                        Sousou no Frieren 2nd Season                                       |  8 months ago | 01/17/2026 |  04/05/2026 |
@@ -300,8 +300,8 @@
 | [10620](https://myanimelist.net/anime/10620) |     tv     |  2011  |   8   |                                              Mirai Nikki (TV)                                             |  3 years ago  | 06/11/2021 |  06/12/2021 |
 | [17895](https://myanimelist.net/anime/17895) |     tv     |  2013  |   9   |                                                Golden Time                                                |  5 years ago  | 06/04/2021 |  06/05/2021 |
 | [25397](https://myanimelist.net/anime/25397) |     tv     |  2015  |   6   |                                                Absolute Duo                                               |  5 years ago  |      -     |  06/05/2021 |
-| [12175](https://myanimelist.net/anime/12175) |     tv     |  2012  |   6   |                                         Koi to Senkyo to Chocolate                                        |  5 years ago  | 06/03/2021 |  06/03/2021 |
-| [18045](https://myanimelist.net/anime/18045) |   special  |  2013  |   6   |                                  Koi to Senkyo to Chocolate: Koi Imouto!                                  |  5 years ago  | 06/03/2021 |  06/03/2021 |
+| [12175](https://myanimelist.net/anime/12175) |     tv     |  2012  |   6   |                                         Koi to Senkyo to Chocolate                                        |  6 years ago  | 06/03/2021 |  06/03/2021 |
+| [18045](https://myanimelist.net/anime/18045) |   special  |  2013  |   6   |                                  Koi to Senkyo to Chocolate: Koi Imouto!                                  |  6 years ago  | 06/03/2021 |  06/03/2021 |
 | [34881](https://myanimelist.net/anime/34881) |     tv     |  2017  |   8   |                                                  Aho Girl                                                 |  6 years ago  | 06/01/2021 |  06/01/2021 |
 | [32648](https://myanimelist.net/anime/32648) |     tv     |  2016  |   7   |                                                 Handa-kun                                                 |  6 years ago  | 05/30/2021 |  05/30/2021 |
 | [33487](https://myanimelist.net/anime/33487) |     tv     |  2017  |   7   |                                          Masamune-kun no Revenge                                          |  6 years ago  | 05/29/2021 |  05/29/2021 |

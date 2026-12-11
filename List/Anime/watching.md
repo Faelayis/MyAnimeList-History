@@ -2,4 +2,4 @@
 
 |                      id                      | Type | Season | Score |                 Title                | Watched |   Updated  | Start Date |
 | :------------------------------------------: | :--: | :----: | :---: | :----------------------------------: | :-----: | :--------: | :--------: |
-| [63181](https://myanimelist.net/anime/63181) |  tv  |  2026  |   -   | Tougen Anki: Nikko Kegon no Taki-hen |   3/12  | 5 days ago | 12/04/2026 |
+| [63181](https://myanimelist.net/anime/63181) |  tv  |  2026  |   -   | Tougen Anki: Nikko Kegon no Taki-hen |   3/12  | 6 days ago | 12/04/2026 |
