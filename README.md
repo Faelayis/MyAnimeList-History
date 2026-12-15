@@ -32,7 +32,7 @@ List Sync From MyAnimeList (update every day)
 | [59193](https://myanimelist.net/anime/59193) |    tv   |  2026  |   -   |                                  Mushoku Tensei III: Isekai Ittara Honki Dasu                                 |   9/14  |  2 weeks ago  | 07/10/2026 |
 | [49236](https://myanimelist.net/anime/49236) |   ona   |  2021  |   -   |                                    Youjo Senki: Sabaku no Pasta Daisakusen                                    |   1/1   |  3 months ago | 07/10/2026 |
 | [51553](https://myanimelist.net/anime/51553) |    tv   |  2026  |   -   |                                           Tongari Boushi no Atelier                                           |   9/13  |  3 months ago | 05/07/2026 |
-| [62001](https://myanimelist.net/anime/62001) |    tv   |  2026  |   -   |                                                 Yomi no Tsugai                                                |   2/24  |  5 months ago | 04/15/2026 |
+| [62001](https://myanimelist.net/anime/62001) |    tv   |  2026  |   -   |                                                 Yomi no Tsugai                                                |   2/24  |  6 months ago | 04/15/2026 |
 | [59983](https://myanimelist.net/anime/59983) |    tv   |  2026  |   -   |                                      Tsue to Tsurugi no Wistoria Season 2                                     |   8/12  |  2 weeks ago  | 04/13/2026 |
 
 
@@ -57,7 +57,7 @@ List Sync From MyAnimeList (update every day)
 |                      id                      |    Type    | Season |    Source    |                                                        Title                                                        |    Updated    | Plan Start Date |
 | :------------------------------------------: | :--------: | :----: | :----------: | :-----------------------------------------------------------------------------------------------------------------: | :-----------: | :-------------: |
 | [65023](https://myanimelist.net/anime/65023) |     tv     |  2027  |     manga    |                                     Tougen Anki: Nikko Kegon no Taki-hen Part 2                                     |   Last week   |        -        |
-| [60223](https://myanimelist.net/anime/60223) |     tv     |  2026  |   web_manga  |                                                Kaya-chan wa Kowakunai                                               |  5 months ago |        -        |
+| [60223](https://myanimelist.net/anime/60223) |     tv     |  2026  |   web_manga  |                                                Kaya-chan wa Kowakunai                                               |  6 months ago |        -        |
 | [62613](https://myanimelist.net/anime/62613) |     tv     |  2027  |     manga    |                                                    Youchien Wars                                                    |  6 months ago |        -        |
 | [63130](https://myanimelist.net/anime/63130) | tv_special |  2026  |     manga    |                                             Boku no Hero Academia: More                                             |  7 months ago |        -        |
 | [64105](https://myanimelist.net/anime/64105) |     ova    |    -   |     manga    |                                               5-toubun no Hanayome OVA                                              |  7 months ago |        -        |
