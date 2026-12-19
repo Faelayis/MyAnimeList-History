@@ -4,9 +4,9 @@ List Sync From MyAnimeList (update every day)
 
 #### Watching (1) ``0.29%``
 
-|                      id                      | Type | Season | Score |                 Title                | Watched |  Updated  | Start Date |
-| :------------------------------------------: | :--: | :----: | :---: | :----------------------------------: | :-----: | :-------: | :--------: |
-| [63181](https://myanimelist.net/anime/63181) |  tv  |  2026  |   -   | Tougen Anki: Nikko Kegon no Taki-hen |   3/12  | Last week | 12/04/2026 |
+|                      id                      | Type | Season | Score |                 Title                | Watched |   Updated   | Start Date |
+| :------------------------------------------: | :--: | :----: | :---: | :----------------------------------: | :-----: | :---------: | :--------: |
+| [63181](https://myanimelist.net/anime/63181) |  tv  |  2026  |   -   | Tougen Anki: Nikko Kegon no Taki-hen |   3/12  | 2 weeks ago | 12/04/2026 |
 
 *[](https://github.com/Faelayis/MyAnimeList-History/blob/master/List/Anime/watching.md)*
 
@@ -56,7 +56,7 @@ List Sync From MyAnimeList (update every day)
 
 |                      id                      |    Type    | Season |    Source    |                                                        Title                                                        |    Updated    | Plan Start Date |
 | :------------------------------------------: | :--------: | :----: | :----------: | :-----------------------------------------------------------------------------------------------------------------: | :-----------: | :-------------: |
-| [65023](https://myanimelist.net/anime/65023) |     tv     |  2027  |     manga    |                                     Tougen Anki: Nikko Kegon no Taki-hen Part 2                                     |   Last week   |        -        |
+| [65023](https://myanimelist.net/anime/65023) |     tv     |  2027  |     manga    |                                     Tougen Anki: Nikko Kegon no Taki-hen Part 2                                     |  2 weeks ago  |        -        |
 | [60223](https://myanimelist.net/anime/60223) |     tv     |  2026  |   web_manga  |                                                Kaya-chan wa Kowakunai                                               |  6 months ago |        -        |
 | [62613](https://myanimelist.net/anime/62613) |     tv     |  2027  |     manga    |                                                    Youchien Wars                                                    |  6 months ago |        -        |
 | [63130](https://myanimelist.net/anime/63130) | tv_special |  2026  |     manga    |                                             Boku no Hero Academia: More                                             |  7 months ago |        -        |
