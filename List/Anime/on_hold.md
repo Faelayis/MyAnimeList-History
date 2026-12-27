@@ -2,7 +2,7 @@
 
 |                      id                      |   Type  | Season | Score |                                                     Title                                                     | Watched |    Updated    | Start Date |
 | :------------------------------------------: | :-----: | :----: | :---: | :-----------------------------------------------------------------------------------------------------------: | :-----: | :-----------: | :--------: |
-| [63181](https://myanimelist.net/anime/63181) |    tv   |  2026  |   -   |                                      Tougen Anki: Nikko Kegon no Taki-hen                                     |   3/12  |   Yesterday   | 12/04/2026 |
+| [63181](https://myanimelist.net/anime/63181) |    tv   |  2026  |   -   |                                      Tougen Anki: Nikko Kegon no Taki-hen                                     |   3/12  |   2 days ago  | 12/04/2026 |
 | [59970](https://myanimelist.net/anime/59970) |    tv   |  2026  |   7   |                                   Tensei shitara Slime Datta Ken 4th Season                                   |  15/24  |   Last month  | 09/04/2026 |
 | [59193](https://myanimelist.net/anime/59193) |    tv   |  2026  |   -   |                                  Mushoku Tensei III: Isekai Ittara Honki Dasu                                 |   9/14  |   Last month  | 07/10/2026 |
 | [49236](https://myanimelist.net/anime/49236) |   ona   |  2021  |   -   |                                    Youjo Senki: Sabaku no Pasta Daisakusen                                    |   1/1   |  4 months ago | 07/10/2026 |
@@ -112,7 +112,7 @@
 | [40935](https://myanimelist.net/anime/40935) |    tv   |  2021  |   -   |                                              Beastars 2nd Season                                              |   8/12  |  5 years ago  | 07/20/2021 |
 | [43969](https://myanimelist.net/anime/43969) |    tv   |  2021  |   -   |                                                Kanojo mo Kanojo                                               |   3/12  |  5 years ago  | 07/05/2021 |
 | [40904](https://myanimelist.net/anime/40904) |    tv   |  2021  |   -   |                                              Bokutachi no Remake                                              |   2/12  |  5 years ago  | 07/04/2021 |
-|  [6746](https://myanimelist.net/anime/6746)  |    tv   |  2010  |   -   |                                                   Durarara!!                                                  |  14/24  |  5 years ago  | 06/17/2021 |
+|  [6746](https://myanimelist.net/anime/6746)  |    tv   |  2010  |   -   |                                                   Durarara!!                                                  |  14/24  |  6 years ago  | 06/17/2021 |
 | [37976](https://myanimelist.net/anime/37976) |    tv   |  2018  |   -   |                                                Zombieland Saga                                                |   3/12  |  6 years ago  | 05/28/2021 |
 | [18153](https://myanimelist.net/anime/18153) |    tv   |  2013  |   -   |                                               Kyoukai no Kanata                                               |   5/12  |  4 years ago  | 05/27/2021 |
 | [43007](https://myanimelist.net/anime/43007) |    tv   |  2021  |   -   |                                  Osananajimi ga Zettai ni Makenai Love Comedy                                 |   5/12  |  6 years ago  | 05/25/2021 |
